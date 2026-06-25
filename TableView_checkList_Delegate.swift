@@ -1,5 +1,4 @@
 //
-//  ViewController.swift
 //  UIKChecklist
 //
 //  Created by Volodymyr Dziubenko on 20.06.2026.
